@@ -1,7 +1,6 @@
-#include <bits/stdc++.h>
+//#include <bits/stdc++.h>
 #include <iostream>
 using namespace std;
-
 
 int main() {
     char op;
@@ -9,6 +8,7 @@ int main() {
 
     std::cout << "Gebe deine Matheaufgabe ein:" << std::endl;
     std::cin >> a >> op >> b;
+
     if (op == '+') {
         res = a + b;
     } else if (op == '-') {
